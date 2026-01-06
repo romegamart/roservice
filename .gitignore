@@ -1,0 +1,11 @@
+# Secrets (CRITICAL)
+*.json
+.env
+
+# Django
+__pycache__/
+db.sqlite3
+media/
+
+# Archives
+*.zip
